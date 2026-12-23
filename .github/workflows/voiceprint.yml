@@ -1,0 +1,30 @@
+name: VoicePrint checks
+on:
+  pull_request:
+    paths:
+      - 'skills/voiceprint/**'
+      - '.github/workflows/voiceprint.yml'
+  push:
+    paths:
+      - 'skills/voiceprint/**'
+      - '.github/workflows/voiceprint.yml'
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.10', '3.12']
+    defaults:
+      run:
+        working-directory: skills/voiceprint
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python tools/phonetic_coverage.py predict scripts/american-english.md
+      - run: python tools/benchmark.py --budget 80
