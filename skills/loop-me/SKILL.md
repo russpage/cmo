@@ -39,25 +39,27 @@ Do not use this skill to invent a strategy from a blank page. Use grill-me first
 
 ### Starter gates, if no rubric file is available
 
+Use these pass tests exactly. They match the starter rubric.
+
 Required:
 
 - Goal: the draft serves the stated goal in one clear action.
-- Audience: the draft is written for the named audience.
+- Audience: the draft is written for the named audience, and not for everyone.
 - Offer: the offer, price or commitment, and next step match the approved context.
-- Facts: every factual claim is sourced, approved, or marked `TODO`.
-- Glossary: approved names and terms are used.
-- Proof: proof points come from the approved list.
-- Measurement language: attribution, direct influence, and incrementality are not mixed.
-- Call to action: there is one primary next step.
+- Facts: every factual claim is sourced, approved, or marked `TODO`. No invented numbers.
+- Glossary: approved names and terms are used. Avoid-list words are absent.
+- Proof: proof points come from the approved list. No unsupported superlatives.
+- Measurement language: attribution, direct influence, and incrementality are not mixed. Causal claims have causal evidence.
+- Call to action: there is one primary next step, and it matches the goal.
 - Approval path: send, publish, or spend is not treated as already approved.
 - Privacy: no private customer data, credentials, or internal-only notes appear in an external draft.
 
 Optional, and Not applicable when they do not fit the asset:
 
-- Subject line or headline
-- Voice
-- Accessibility
-- Legal or compliance
+- Subject line or headline: specific, accurate, and within the agreed length.
+- Voice: matches the approved voice notes, if those notes exist.
+- Accessibility: links, alt text, and reading order are usable.
+- Legal or compliance: required disclaimers are present.
 
 ### Loop log format
 
