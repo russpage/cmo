@@ -45,8 +45,9 @@ Copy this file into a private Home Repo and edit the gates to match the job. Kee
 
 ## Score
 
-- Required gates passed:
+- Required gates passed or not applicable:
 - Required gates failed:
+- Optional gates failed:
 - Overall: Pass / Fail / Needs a human decision
 - Smallest revisions needed:
 

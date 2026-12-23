@@ -47,7 +47,7 @@ Write instructions an assistant can follow without guessing. The reader is a cap
 
 **Rules**
 
-- Write guardrails as observable actions: “Link every market claim to a live source,” not “be careful with facts.”
+- Write guardrails as observable actions: “Cite every market claim with a live source or a named file,” not “be careful with facts.”
 - Name forbidden actions: send, publish, spend, invent a number, paste private data into a public file.
 
 **Examples**
@@ -64,7 +64,7 @@ Write instructions an assistant can follow without guessing. The reader is a cap
 | Vague | Clearer |
 | --- | --- |
 | Make it punchy. | Open with the offer and the audience in the first sentence. Keep the subject line under 50 characters. |
-| Do some research. | Find three live sources for each competitor claim. If a claim has no source, write “not found.” |
+| Do some research. | Find three checkable sources for each competitor claim. Use a URL when one exists, or name the file the user provided. If a claim has no source, write “not found.” |
 | Keep it on brand. | Use the approved product name from the glossary. Do not use the words on the “avoid” list. |
 | Be thorough. | Cover goal, audience, offer, channel, owner, date, and approval path. Mark anything unknown as `TODO`. |
 

@@ -19,7 +19,7 @@ This Home Repo is the private working home for [team or leader name]. Assistants
 3. Lead with the finding, then the evidence, then the gaps. Use a consulting-style summary a busy leader can scan.
 4. When a plan is still fuzzy, run a structured interview before build work.
 5. When a draft exists, score it against `eval-rubric.md` before human review.
-6. When research is required, link every factual claim to a live source, or write `not found`.
+6. When research is required, cite every factual claim. Use a live source link when one exists, or the name of the file or note that supports the claim. Write `not found` when the claim cannot be sourced.
 7. Keep attribution, direct influence, and incrementality in separate lanes.
 8. Put every send, publish, or spend action on `waiting-on-me.md` as one concrete item, then wait.
 

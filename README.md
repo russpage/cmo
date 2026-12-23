@@ -137,7 +137,7 @@ A practical sequence for a campaign or weekly operating rhythm:
 1. Fill [client-context.md](templates/client-context.md) and [glossary.md](templates/glossary.md) in your private folder.
 2. Run [Grill Me](skills/grill-me/SKILL.md) before anyone builds.
 3. Use [Research](skills/research/SKILL.md) when a claim needs a live source.
-4. Draft the work, then run [Loop Me](skills/loop-me/SKILL.md) against [eval-rubric.md](templates/eval-rubric.md).
+4. Draft the work, then run [Loop Me](skills/loop-me/SKILL.md) against a filled `eval-rubric.md`, the starter [eval-rubric.md](templates/eval-rubric.md), or the starter gates inside the Loop Me skill if no rubric file is at hand.
 5. Put send, publish, or spend actions on [waiting-on-me.md](templates/waiting-on-me.md) with [Approval Queue](skills/approval-queue/SKILL.md).
 6. Report results with [Marketing Measurement](skills/marketing-measurement/SKILL.md).
 7. Close the loop with [Retro](skills/retro/SKILL.md), and use [Handoff](skills/handoff/SKILL.md) if another person or tool picks up the work.
