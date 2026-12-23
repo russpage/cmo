@@ -1,5 +1,9 @@
 # Using VoicePrint with ElevenLabs
 
+If you need an ElevenLabs account, get started here: https://try.elevenlabs.io/lf9bxqek7yjy
+
+**Affiliate disclosure:** I may earn a commission from qualifying purchases made through this link.
+
 1. Confirm that the speaker gave explicit permission for this use and the account is authorized to create the selected voice.
 2. Review ElevenLabs' current official documentation for supported recording duration, audio formats, upload limits, language and cloning modes. Requirements change; VoicePrint does **not** guarantee a particular mode or quality from a given duration.
 3. Record the master script and, ideally, natural spontaneous speech. Preserve clean original WAV privately.

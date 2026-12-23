@@ -1,6 +1,6 @@
 # Master recording script — American English
 
-Read in your normal speaking voice, at your normal pace. Don't try to sound like a narrator. Pronounce words as you naturally would. Do not read instructions in square brackets.
+[Read in your normal speaking voice, at your normal pace. Do not read instructions in square brackets.]
 
 You know, I've been thinking about something lately. Isn't it strange how the smallest decisions can change the entire direction of your life? Sometimes you know exactly what you're doing. Other times, you're just figuring it out as you go. And that's okay.
 

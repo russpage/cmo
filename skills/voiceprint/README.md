@@ -2,7 +2,15 @@
 
 **An open-source AI skill for recording a consenting speaker's natural voice**, with scripts, conversational prompts, accent checks and local recording diagnostics. Designed for use with ElevenLabs and other authorized voice synthesis platforms.
 
-**Status:** practical first release. No verified complete phoneme coverage, guaranteed resemblance or automatic voice-model training.
+**Status: v0.2.** Dictionary-based phoneme coverage, local MFA forced-alignment integration, adaptive prompts and benchmarking. No guaranteed resemblance or automatic voice-model training.
+
+## Use with ElevenLabs
+
+Get started with ElevenLabs: https://try.elevenlabs.io/lf9bxqek7yjy
+
+**Affiliate disclosure:** I may earn a commission from qualifying purchases made through this link. VoicePrint is platform-independent; you can use another authorized voice synthesis provider instead.
+
+See `adapters/elevenlabs.md` for setup and recording guidance.
 
 ## How someone uses it
 
@@ -32,10 +40,22 @@ python skills/voiceprint/tools/text_inventory.py skills/voiceprint/scripts/ameri
 python -m unittest discover -s skills/voiceprint/tests -v
 ```
 
-The recording checker handles uncompressed integer PCM WAV audio, identifies sample clipping, RMS level, peak level, duration and approximate silent-sample fraction. It does not certify room quality, speech intelligibility or voice likeness. The text tool counts orthographic probes, **not** phonemes or triphones.
+The recording checker handles uncompressed integer PCM WAV audio, identifies sample clipping, RMS level, peak level, duration and approximate quiet-sample fraction. It does not certify room quality, speech intelligibility or voice likeness. The text tool counts orthographic probes, **not** phonemes or triphones.
 
 ## Privacy, rights and accuracy
 
 Only record and clone voices with explicit informed permission; avoid deceptive impersonation. Never commit speaker recordings, biometric material, consent documents bearing personal data, transcripts containing secrets or API keys to a public repo. MIT covers the code/text, not ownership of a person's voice. See `consent/TEMPLATE.md`.
 
-The base script is **not phonetically validated**. A true coverage optimizer would require an accent-aware pronunciation lexicon, phonetic alignment on real recordings, a held-out test set and controlled evaluation. See `evaluation/PROTOCOL.md`.
+## Phonetic validation and adaptive recording
+
+Install the pinned dictionary and run the predictor from this directory:
+
+```sh
+python -m pip install -r requirements.txt
+python tools/phonetic_coverage.py predict scripts/american-english.md
+python tools/benchmark.py --budget 80
+```
+
+The master script's predicted inventory covers all 39 canonical stress-stripped ARPAbet categories in CMUdict 1.1.1. It does not cover every transition, every English accent or the speaker's actual pronunciation. To align real audio locally with optional Montreal Forced Aligner and select a short supplemental script, follow `phonetics/README.md`. To test whether this improves voice synthesis, follow `evaluation/PROTOCOL.md`.
+
+Python tests cover dictionary coverage, accent mapping, alignment parsing, adapter invocation (mocked), prompt selection, and the original audio diagnostics. Acoustic-model inference requires MFA and consented audio; not included in the test suite.
