@@ -4,6 +4,14 @@
 
 **Status: v0.2.** Dictionary-based phoneme coverage, local MFA forced-alignment integration, adaptive prompts and benchmarking. No guaranteed resemblance or automatic voice-model training.
 
+## Use with ElevenLabs
+
+Get started with ElevenLabs: https://try.elevenlabs.io/lf9bxqek7yjy
+
+**Affiliate disclosure:** I may earn a commission from qualifying purchases made through this link. VoicePrint is platform-independent; you can use another authorized voice synthesis provider instead.
+
+See `adapters/elevenlabs.md` for setup and recording guidance.
+
 ## How someone uses it
 
 1. Download this folder, or point an AI assistant that supports skills to `SKILL.md`. Ask: "Use VoicePrint to prepare a 10-minute American English recording session for my own voice."
