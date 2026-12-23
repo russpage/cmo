@@ -6,8 +6,6 @@ What should you actually say when you sit down to record a voice sample for AI? 
 
 The American English master script covers all 39 canonical stress-stripped ARPAbet phone categories in CMUdict 1.1.1 (dictionary prediction, not a guarantee of actual pronunciation). Optional local alignment estimates which sounds occurred in a recording and selects supplemental sentences for missing target sequences. Improved clone resemblance has not yet been demonstrated.
 
-**Status: v0.2.** Dictionary-based phoneme coverage, local MFA forced-alignment integration, adaptive prompts and benchmarking. No guaranteed resemblance or automatic voice-model training.
-
 ## Use with ElevenLabs
 
 Get started with ElevenLabs: https://try.elevenlabs.io/lf9bxqek7yjy
