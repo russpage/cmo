@@ -1,6 +1,10 @@
 # VoicePrint
 
-**An open-source AI skill for recording a consenting speaker's natural voice**, with scripts, conversational prompts, accent checks and local recording diagnostics. Designed for use with ElevenLabs and other authorized voice synthesis platforms.
+**Know what to record before you clone a voice.**
+
+What should you actually say when you sit down to record a voice sample for AI? VoicePrint gives you a ready-to-read script, prompts for natural conversation, and optional tools to check recorded speech and choose the next lines to read. It's an open-source recording skill for your own voice or a consenting speaker, not a voice-cloning engine.
+
+The American English master script covers all 39 canonical stress-stripped ARPAbet phone categories in CMUdict 1.1.1 (dictionary prediction, not a guarantee of actual pronunciation). Optional local alignment estimates which sounds occurred in a recording and selects supplemental sentences for missing target sequences. Improved clone resemblance has not yet been demonstrated.
 
 **Status: v0.2.** Dictionary-based phoneme coverage, local MFA forced-alignment integration, adaptive prompts and benchmarking. No guaranteed resemblance or automatic voice-model training.
 
@@ -12,7 +16,24 @@ Get started with ElevenLabs: https://try.elevenlabs.io/lf9bxqek7yjy
 
 See `adapters/elevenlabs.md` for setup and recording guidance.
 
-## How someone uses it
+## Quick start — no code required
+
+1. Open [the recording script](scripts/american-english.md) in your browser.
+2. Use a phone recorder, a desktop recording app such as Audacity or GarageBand, or a dedicated audio recorder. Record in a quiet room, in your natural voice.
+3. Read the script, then spend a few minutes answering the [conversation prompts](prompts/unscripted.md) if the intended voice style and provider support that approach.
+4. Listen to the recording, and keep a private original. Upload a compatible copy to your chosen authorized voice synthesis platform.
+
+### Use it with an AI assistant
+
+Use the [skill instructions](SKILL.md) and referenced files in an assistant that can read uploaded files or repository contents. For example, use a compatible skill-aware agent, or provide the instructions manually to ChatGPT, Claude or Gemini. Ask: “Use VoicePrint to guide me through recording my own voice.” The assistant's ability to run code, access files or analyze audio depends on its environment. No AI assistant is needed to follow the recording script yourself.
+
+### Recording formats and compatibility
+
+Common voice recorders can capture the initial sample. The optional local recording checker expects uncompressed integer PCM WAV; if your recorder exports M4A or MP3, you can convert a copy to PCM WAV for analysis, but conversion cannot recover lost audio detail. For upload, use the voice provider's supported formats and recording guidance. ElevenLabs currently recommends 192 kbps MP3 for upload; see https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/what-files-do-you-accept-for-voice-cloning. Preserve your original separately.
+
+You do not need Python for the manual recording workflow. Install the optional Python tools for dictionary coverage reporting, and Montreal Forced Aligner for estimated phone alignment and adaptive prompts.
+
+## Guided recording workflow
 
 1. Download this folder, or point an AI assistant that supports skills to `SKILL.md`. Ask: "Use VoicePrint to prepare a 10-minute American English recording session for my own voice."
 2. Choose a mode: **minimal** (~3 min), **standard** (~10 min), **professional** (30–60 min) or **archival** (2+ hours). Times are collection targets, not provider guarantees.
