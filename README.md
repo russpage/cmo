@@ -2,7 +2,7 @@
 
 **A public workbench for turning marketing methods into AI-powered workflows.**
 
-I'm Russ Page. I've spent 25 years working across the disciplines that make up marketing, and I'm teaching marketing automation at BYU.
+I'm Russ Page, CMO at LGCY (https://getlgcy.com). I've spent 25 years working across the disciplines that make up marketing, and I'm teaching marketing automation at BYU.
 
 We're reaching a point where nearly every repeatable task in the marketing stack can be automated, at least in part. Research, positioning, creative production, campaign execution, analytics and customer communications are all changing. The interesting question is no longer just what AI can do. It's how we teach it to do the work well, and how we know when it gets the work right.
 
