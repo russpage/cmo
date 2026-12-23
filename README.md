@@ -1,10 +1,14 @@
-# CMO — marketing methods for AI
+# CMO — building the automated marketing stack
 
-**A CMO's public workbench: reusable AI skills, with the method and tests in view.**
+**A public workbench for turning marketing methods into AI-powered workflows.**
 
-I'm Russ Page, a marketing executive and educator. I'm building a public workbench for marketers who want to use AI to do substantive work, not just generate more content.
+I'm Russ Page. I've spent 25 years working across the disciplines that make up marketing, and I'm teaching marketing automation at BYU.
 
-The idea is to turn specific marketing problems into reusable skills: give an AI assistant the steps, the supporting evidence, the tools to execute them, and a way to check the result. Where a method comes from research or experience, I want to make that source visible. Where a result hasn't been validated, I want to make that visible too.
+We're reaching a point where nearly every repeatable task in the marketing stack can be automated, at least in part. Research, positioning, creative production, campaign execution, analytics and customer communications are all changing. The interesting question is no longer just what AI can do. It's how we teach it to do the work well, and how we know when it gets the work right.
+
+That's what I'm building here.
+
+CMO is a public place to develop and share marketing skills, tools and workflows. The goal is to turn research, tested methods and real-world marketing experience into instructions AI can follow, code it can run and results we can check.
 
 ## Start here
 
@@ -12,19 +16,20 @@ The idea is to turn specific marketing problems into reusable skills: give an AI
 | --- | --- |
 | [VoicePrint](skills/voiceprint/README.md) | Know what to record before cloning a voice. Read a script with measured phonetic coverage, gather natural speech and, with optional local alignment, identify which sounds to record next. |
 
-VoicePrint is the first published skill. More marketing strategy, research, positioning, measurement and automation methods are intended for this repository as they're documented and ready to share.
+VoicePrint is the first published skill. I'm building toward a growing collection of tools for the marketing stack, sharing them as they're documented and ready to use.
 
 ## How to use a skill
 
-Open its folder and README. Give the `SKILL.md` file and its referenced materials to an AI assistant that can read them, or follow the instructions yourself. Some skills may include optional code or tools; their READMEs explain the requirements.
+Open its folder and README. Give the `SKILL.md` file and its referenced materials to an AI assistant that can read them, or follow the instructions yourself. Some skills include optional code or tools; their READMEs explain the requirements.
 
 ## What I'm building toward
 
-- Methods you can reuse rather than prompts you have to reinvent.
+- Repeatable methods rather than prompts you have to reinvent.
 - Source material and assumptions you can inspect.
 - Tests and benchmarks when a result can be measured.
+- Human judgment and oversight where they matter.
 - Explicit limits instead of unsupported promises.
 
-This is a work in progress, not a finished marketing platform. If you try a skill, share what worked, what didn't, or what you'd change in the repository's issues.
+This is an evolving independent project, not a completed marketing platform or an official BYU resource. If you try a skill, share what worked, what didn't, or what you'd change.
 
 https://github.com/russpage/cmo/issues
