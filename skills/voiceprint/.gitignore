@@ -1,0 +1,12 @@
+# Private recordings and credentials must never be committed
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aiff
+*.aif
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
