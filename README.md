@@ -10,13 +10,22 @@ That's what I'm building here.
 
 CMO is a public place to develop and share marketing skills, tools and workflows. The goal is to turn research, tested methods and real-world marketing experience into instructions AI can follow, code it can run and results we can check.
 
-## Start here
+## The workbench — skill directory
 
-| Skill | What it helps you do |
-| --- | --- |
-| [VoicePrint](skills/voiceprint/README.md) | Know what to record before cloning a voice. Read a script with measured phonetic coverage, gather natural speech and, with optional local alignment, identify which sounds to record next. |
+This is a living directory of the marketing stack I'm building out. Each entry describes a job to be done, not just a tool or a prompt. I'll add new entries and update their status as the work progresses.
 
-VoicePrint is the first published skill. I'm building toward a growing collection of tools for the marketing stack, sharing them as they're documented and ready to use.
+| Skill or workflow | What it's for | Status |
+| --- | --- | --- |
+| [VoicePrint](skills/voiceprint/README.md) | Prepare voice recordings for AI voice cloning, with a read-aloud script, natural speech prompts and optional phonetic checks. | Available |
+| Customer research and jobs to be done | Turn customer interviews and decision histories into evidence about why people choose a product. | Planned |
+| Product positioning and messaging | Turn product facts, customer language and evidence into clear, defensible copy. | Planned |
+| Marketing strategy and go-to-market | Connect market choices, positioning, channels, execution and measurement. | Planned |
+| Pricing and offer design | Structure pricing decisions and test offer assumptions. | Planned |
+| Website and campaign tracking | Audit event tracking, attribution and analytics instrumentation. | Planned |
+| Lifecycle marketing | Design and evaluate email, SMS and customer journeys. | Planned |
+| Marketing performance measurement | Connect marketing activities to business outcomes and diagnose what's working. | Planned |
+
+**Status key:** Available = published and usable; In development = active work with no release yet; Planned = an intended area of exploration, not a release commitment or a claim that a skill is already available. The directory will change as skills are added, revised and tested.
 
 ## How to use a skill
 
