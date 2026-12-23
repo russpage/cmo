@@ -1,6 +1,8 @@
 # CMO — building the automated marketing stack
 
-**A public workbench for turning marketing methods into AI-powered workflows.**
+**Open-source AI skills and automations for the marketing stack.**
+
+CMO is a growing collection of AI skills, tools and automations that marketers can use to execute work across the marketing stack. We're taking established marketing methods—from customer research and positioning to campaign execution and performance measurement—and turning them into reusable workflows that AI assistants can run.
 
 I'm Russ Page, CMO at LGCY (https://getlgcy.com). I've spent 25 years working across the disciplines that make up marketing, and I'm teaching marketing automation at BYU.
 
@@ -8,7 +10,7 @@ We're reaching a point where nearly every repeatable task in the marketing stack
 
 That's what I'm building here.
 
-CMO is a public place to develop and share marketing skills, tools and workflows. The goal is to turn research, tested methods and real-world marketing experience into instructions AI can follow, code it can run and results we can check.
+The goal is to turn research, tested methods and real-world marketing experience into instructions AI can follow, code it can run and results we can check.
 
 ## The workbench — skill directory
 
