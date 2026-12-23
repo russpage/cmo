@@ -14,6 +14,10 @@ Get started with ElevenLabs: https://try.elevenlabs.io/lf9bxqek7yjy
 
 See `adapters/elevenlabs.md` for setup and recording guidance.
 
+## Guided session with your AI assistant
+
+Give the assistant `SKILL.md` and the referenced resources. Ask it to guide you through the process one step at a time. It should help you choose a recording mode, check your setup, offer to open the appropriate recording tool, present the exact reading passage, check playback, and guide you through testing the result. If it cannot open websites or analyze audio, it will provide links and manual checks instead. You can also follow the manual path below.
+
 ## Quick start — no code required
 
 1. Open [the recording script](scripts/american-english.md) in your browser.
@@ -33,7 +37,7 @@ You do not need Python for the manual recording workflow. Install the optional P
 
 ## Guided recording workflow
 
-1. Download this folder, or point an AI assistant that supports skills to `SKILL.md`. Ask: "Use VoicePrint to prepare a 10-minute American English recording session for my own voice."
+1. Download this folder, or point an AI assistant that supports skills to `SKILL.md`. Ask: "Use VoicePrint to walk me through recording my own voice, one step at a time."
 2. Choose a mode: **minimal** (~3 min), **standard** (~10 min), **professional** (30–60 min) or **archival** (2+ hours). Times are collection targets, not provider guarantees.
 3. Follow the recording setup below. Record the master script in `scripts/american-english.md` in your everyday voice.
 4. For standard or longer sessions, speak freely using `prompts/unscripted.md`, then add any applicable `accents/en-US.md` probes.

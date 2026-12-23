@@ -33,6 +33,8 @@ This is a living directory of the marketing stack I'm building out. Each entry d
 
 Open its folder and README. Give the `SKILL.md` file and its referenced materials to an AI assistant that can read them, or follow the instructions yourself. Some skills include optional code or tools; their READMEs explain the requirements.
 
+The [guided skill standard](SKILL-STANDARD.md) defines how each skill should establish the outcome, prepare inputs, guide or execute each step, and validate the result. The intent is to complete a task with AI, not just get an instruction sheet.
+
 ## What I'm building toward
 
 - Repeatable methods rather than prompts you have to reinvent.
