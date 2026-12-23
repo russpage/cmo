@@ -19,6 +19,7 @@ This is a living directory of the marketing stack I'm building out. Each entry d
 | Skill or workflow | What it's for | Status |
 | --- | --- | --- |
 | [VoicePrint](skills/voiceprint/README.md) | Prepare voice recordings for AI voice cloning, with a read-aloud script, natural speech prompts and optional phonetic checks. | Available |
+| [DataReady](skills/dataready/README.md) | Prepare messy data for databases, CRM imports, analysis and ETL/ELT, with cleaning, validation and a documented readiness decision. | Available |
 | Customer research and jobs to be done | Turn customer interviews and decision histories into evidence about why people choose a product. | Planned |
 | Product positioning and messaging | Turn product facts, customer language and evidence into clear, defensible copy. | Planned |
 | Marketing strategy and go-to-market | Connect market choices, positioning, channels, execution and measurement. | Planned |
