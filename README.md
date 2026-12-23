@@ -24,7 +24,7 @@ This is a living directory of the marketing stack I'm building out. Each entry d
 | Product positioning and messaging | Turn product facts, customer language and evidence into clear, defensible copy. | Planned |
 | Marketing strategy and go-to-market | Connect market choices, positioning, channels, execution and measurement. | Planned |
 | Pricing and offer design | Structure pricing decisions and test offer assumptions. | Planned |
-| Website and campaign tracking | Audit event tracking, attribution and analytics instrumentation. | Planned |
+| [SignalCheck](skills/signalcheck/README.md) | Check GTM, GA4, Meta, Google Ads and other website tags and events; investigate failures and retest fixes. | Available |
 | Lifecycle marketing | Design and evaluate email, SMS and customer journeys. | Planned |
 | Marketing performance measurement | Connect marketing activities to business outcomes and diagnose what's working. | Planned |
 
