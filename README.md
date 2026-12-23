@@ -21,7 +21,7 @@ This is a living directory of the marketing stack I'm building out. Each entry d
 | [VoicePrint](skills/voiceprint/README.md) | Prepare voice recordings for AI voice cloning, with a read-aloud script, natural speech prompts and optional phonetic checks. | Available |
 | [DataReady](skills/dataready/README.md) | Prepare messy data for databases, CRM imports, analysis and ETL/ELT, with cleaning, validation and a documented readiness decision. | Available |
 | Customer research and jobs to be done | Turn customer interviews and decision histories into evidence about why people choose a product. | Planned |
-| Product positioning and messaging | Turn product facts, customer language and evidence into clear, defensible copy. | Planned |
+| [Product Language Fit (PLF)](skills/product-language-fit/README.md) | Connect product facts and customer evidence to a supported reason to choose, then write or audit the message with 12 named checks. | Available |
 | Marketing strategy and go-to-market | Connect market choices, positioning, channels, execution and measurement. | Planned |
 | Pricing and offer design | Structure pricing decisions and test offer assumptions. | Planned |
 | [SignalCheck](skills/signalcheck/README.md) | Check GTM, GA4, Meta, Google Ads and other website tags and events; investigate failures and retest fixes. | Available |
@@ -45,3 +45,4 @@ Open its folder and README. Give the `SKILL.md` file and its referenced material
 This is an evolving independent project, not a completed marketing platform or an official BYU resource. If you try a skill, share what worked, what didn't, or what you'd change.
 
 https://github.com/russpage/cmo/issues
+

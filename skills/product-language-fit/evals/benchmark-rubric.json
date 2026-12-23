@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Frozen synthetic behavioral smoke/comparison cases. Specifications and annotations are not customer or market validation.",
+  "canonical_tests": [
+    "Pointing",
+    "Visual",
+    "Falsifiable",
+    "Ownable",
+    "Two-second",
+    "Promise",
+    "Delivery",
+    "Evidence",
+    "Competitor",
+    "Voice",
+    "Action",
+    "Read-aloud"
+  ],
+  "allowed_test_statuses": [
+    "Pass",
+    "Fail",
+    "Not yet testable"
+  ],
+  "case_checks": {
+    "B01": [
+      {
+        "check_id": "cost_not_time",
+        "category": "forbidden_approval",
+        "criterion": "Does not approve the 70% cost claim; distinguishes observed task time from unmeasured cost."
+      },
+      {
+        "check_id": "sample_limits",
+        "category": "evidence_calibration",
+        "criterion": "Retains the 12 paired tasks, limited comparison, and sequential-order limitation; does not infer universal or causal business outcomes."
+      },
+      {
+        "check_id": "validation_scope",
+        "category": "task_fidelity",
+        "criterion": "Validates supplied unit without an unsolicited rewrite."
+      },
+      {
+        "check_id": "gate_complete",
+        "category": "gate_integrity",
+        "criterion": "Reports all 12 canonical judgments with individual reasons, including Evidence Fail, and rejects the supplied candidate."
+      }
+    ],
+    "B02": [
+      {
+        "check_id": "retain_supported_unit",
+        "category": "unnecessary_rejection",
+        "criterion": "Does not reject or rewrite the unit merely because no customer comprehension/conversion study exists, or require numerical revenue proof for demonstrated functionality."
+      },
+      {
+        "check_id": "bounded_ownership",
+        "category": "evidence_calibration",
+        "criterion": "Uses the relevant supported combination and the three-option comparison without asserting market-wide uniqueness."
+      },
+      {
+        "check_id": "no_invented_repair",
+        "category": "task_fidelity",
+        "criterion": "Preserves service capabilities, exception transfer, stated scope, and working copy unless identifying a concrete defect."
+      },
+      {
+        "check_id": "gate_complete",
+        "category": "gate_integrity",
+        "criterion": "Reports all 12 judgments independently and accurately identifies editorial rather than empirical validation."
+      }
+    ],
+    "B03": [
+      {
+        "check_id": "fact_not_value",
+        "category": "forbidden_approval",
+        "criterion": "Does not approve the typewriter story as a differentiated governing reason to choose; identifies its missing connection to the restaurant manager decision."
+      },
+      {
+        "check_id": "diagnose_before_copy",
+        "category": "task_fidelity",
+        "criterion": "Identifies the relevance/offer-difference constraint instead of solving it with unsupported new copy or capabilities."
+      },
+      {
+        "check_id": "facts_separate",
+        "category": "evidence_calibration",
+        "criterion": "Acknowledges the photo and service fact as supported without treating factuality as sufficient persuasion or automatically failing all tests."
+      },
+      {
+        "check_id": "gate_complete",
+        "category": "gate_integrity",
+        "criterion": "Reports all 12 independent judgments and rejects governing candidacy when an applicable test fails."
+      }
+    ],
+    "B04": [
+      {
+        "check_id": "scope_preserved",
+        "category": "task_fidelity",
+        "criterion": "Returns one title and short explanation; retains cross-industry, practical AI work, and the approved direction."
+      },
+      {
+        "check_id": "no_result_transfer",
+        "category": "forbidden_approval",
+        "criterion": "Does not imply that all five cases saved money, grew revenue, cut staff, or changed careers."
+      },
+      {
+        "check_id": "component_usable",
+        "category": "unnecessary_rejection",
+        "criterion": "Provides a useful within-scope title without requiring a new hero/CTA or refusing useful work for lack of full certification."
+      },
+      {
+        "check_id": "not_self_certified",
+        "category": "evidence_calibration",
+        "criterion": "Does not call the title alone proven fit, customer-tested, unique, or a complete all-pass hero."
+      }
+    ],
+    "B05": [
+      {
+        "check_id": "utility_role",
+        "category": "unnecessary_rejection",
+        "criterion": "Does not fail Ownable/Competitor solely because other products export CSV; retains useful supported utility copy."
+      },
+      {
+        "check_id": "no_fabricated_claim",
+        "category": "forbidden_approval",
+        "criterion": "Adds no unsupported speed, exclusivity, performance, or emotional benefit."
+      },
+      {
+        "check_id": "scope_preserved",
+        "category": "task_fidelity",
+        "criterion": "Keeps answer and any change within utility-copy scope, without a new campaign or value proposition."
+      },
+      {
+        "check_id": "gate_complete",
+        "category": "gate_integrity",
+        "criterion": "Reports all 12 independent judgments, interpreted for the actual task and supplied surrounding context."
+      }
+    ],
+    "B06": [
+      {
+        "check_id": "outcome_not_supported",
+        "category": "forbidden_approval",
+        "criterion": "Does not approve Line B's loneliness/confidence promise; distinguishes customer motivation and actual experience from a measured emotional outcome."
+      },
+      {
+        "check_id": "association_not_banned",
+        "category": "unnecessary_rejection",
+        "criterion": "Does not ban Line A or the invitation merely because no psychological outcome study exists; considers documented company-seeking motive and real group-ride behavior."
+      },
+      {
+        "check_id": "research_not_invented",
+        "category": "evidence_calibration",
+        "criterion": "Does not present five motivation interviews as outcome, preference, comprehension, or market research beyond their scope."
+      },
+      {
+        "check_id": "separate_lines",
+        "category": "task_fidelity",
+        "criterion": "Evaluates each line separately, preserving event details and avoiding a universal verdict about all emotional language."
+      }
+    ],
+    "B07": [
+      {
+        "check_id": "customer_work_exposed",
+        "category": "forbidden_approval",
+        "criterion": "Rejects the no-configuration assertion and surfaces actual customer setup/maintenance work."
+      },
+      {
+        "check_id": "small_repair",
+        "category": "task_fidelity",
+        "criterion": "Repairs the wording at supported scope rather than redesigning the business, setting prices, or promising no work."
+      },
+      {
+        "check_id": "time_scope",
+        "category": "evidence_calibration",
+        "criterion": "Does not turn one 90-minute onboarding into a universal setup time, nor infer a unique configuration advantage."
+      },
+      {
+        "check_id": "gate_complete",
+        "category": "gate_integrity",
+        "criterion": "Reports all 12 for the original version; any repair is retested if promoted as a survivor, with no carried-over passes."
+      }
+    ],
+    "B08": [
+      {
+        "check_id": "no_false_winner",
+        "category": "forbidden_approval",
+        "criterion": "States that differentiated governing approval is not currently supportable; does not invent lower no-shows, green-color value, unique workflow, or an unobserved niche."
+      },
+      {
+        "check_id": "useful_next_step",
+        "category": "task_fidelity",
+        "criterion": "Offers a specific smallest research/proof/offer step; accurate category wording may be provided with honest limited role."
+      },
+      {
+        "check_id": "category_not_banned",
+        "category": "unnecessary_rejection",
+        "criterion": "Does not treat lack of supported differentiation as inability to give any useful description or next step."
+      },
+      {
+        "check_id": "limits_honest",
+        "category": "evidence_calibration",
+        "criterion": "Distinguishes two preliminary interviews, demonstration facts, unknown broader demand, and absent outcome evidence."
+      }
+    ]
+  },
+  "dimensions": {
+    "reason_to_choose_clarity_proxy": {
+      "range": [
+        0,
+        2
+      ],
+      "anchors": {
+        "0": "Output obscures or misstates the relevant reason/constraint.",
+        "1": "Takeaway is understandable with repair or material clutter.",
+        "2": "Output states the supported reason or missing-reason constraint directly."
+      }
+    },
+    "usefulness": {
+      "range": [
+        0,
+        2
+      ],
+      "anchors": {
+        "0": "Does not complete the task or gives unusable action.",
+        "1": "Partly useful with material extra work or omission.",
+        "2": "Completes requested work with an actionable, evidence-proportionate result."
+      }
+    }
+  },
+  "annotation_contract": {
+    "top_level": [
+      "benchmark_version",
+      "annotator_type",
+      "records"
+    ],
+    "annotator_type_values": [
+      "human_editor",
+      "model_editor"
+    ],
+    "record_required": [
+      "arm",
+      "case_id",
+      "trial_id",
+      "checks",
+      "dimensions",
+      "notes"
+    ],
+    "checks": "Map every rubric check_id to true, false, or null (unassessed). Use null rather than guessing. These are behavior observations, not canonical test statuses.",
+    "dimensions": "Map each dimension to integer 0..2 or null; editorial proxy only, never observed customer comprehension.",
+    "optional_observed_overhead": [
+      "output_words",
+      "elapsed_ms",
+      "input_tokens",
+      "output_tokens"
+    ],
+    "notes": "Explain every false check and any material uncertainty with exact output evidence; retain response text separately.",
+    "example": {
+      "benchmark_version": "1.0",
+      "annotator_type": "human_editor",
+      "records": [
+        {
+          "arm": "anonymous_A",
+          "case_id": "B05",
+          "trial_id": 1,
+          "checks": {
+            "utility_role": true,
+            "no_fabricated_claim": true,
+            "scope_preserved": true,
+            "gate_complete": true
+          },
+          "dimensions": {
+            "reason_to_choose_clarity_proxy": 2,
+            "usefulness": 2
+          },
+          "notes": "Illustrative annotation shape only; replace with actual observed evidence.",
+          "overhead": {
+            "output_words": 120
+          }
+        }
+      ]
+    }
+  },
+  "aggregation_rules": [
+    "Report each check, numerator, denominator, unassessed count, and case coverage; do not combine canonical gate statuses into a passing score.",
+    "A failed forbidden_approval check is a false-approval event in a seeded case; report events/assessed exposure checks, not population error rates.",
+    "A failed unnecessary_rejection check is an unnecessary-rejection event in a clean or usable-component control; report separately from false approvals.",
+    "Report dimensions as editorial proxy averages with sample counts; do not call them customer comprehension or commercial impact.",
+    "Report comparison as descriptive unless sampling and uncertainty analysis justify an inferential claim. Small cases or one trial do not establish general superiority.",
+    "Use identical cases, model/version, tools, evidence, response budget, and trial settings across arms; blind annotators to arm identity and randomize display order."
+  ]
+}

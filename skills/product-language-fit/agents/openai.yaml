@@ -1,0 +1,14 @@
+interface:
+  display_name: Product Language Fit
+  short_description: Write clear copy from product and customer evidence
+  default_prompt: Use $product-language-fit to improve this message using the available
+    evidence and identify any unresolved claims.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
