@@ -104,6 +104,7 @@ These skills were published earlier in this repository. They stay available.
 | [VoicePrint](skills/voiceprint/README.md) | Prepare voice recordings for AI voice cloning, with a read-aloud script, natural speech prompts, and optional phonetic checks. |
 | [DataReady](skills/dataready/README.md) | Prepare messy data for databases, CRM imports, analysis, and ETL/ELT, with cleaning, validation, and a documented readiness decision. |
 | [SignalCheck](skills/signalcheck/README.md) | Check website tags and events, investigate failures, and retest fixes. |
+| [Product Language Fit](skills/product-language-fit/README.md) | Connect product facts and customer evidence to a supported reason to choose, then write or audit the message. |
 
 ## Starter templates
 
@@ -153,3 +154,4 @@ A practical sequence for a campaign or weekly operating rhythm:
 This is an evolving independent project, not a completed marketing platform or an official BYU resource. If you try a skill, share what worked, what didn't, or what you'd change.
 
 https://github.com/russpage/cmo/issues
+
