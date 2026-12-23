@@ -1,0 +1,28 @@
+name: PLF checks
+on:
+  pull_request:
+    paths:
+      - 'skills/product-language-fit/**'
+      - '.github/workflows/plf.yml'
+  push:
+    paths:
+      - 'skills/product-language-fit/**'
+      - '.github/workflows/plf.yml'
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.10', '3.12']
+    defaults:
+      run:
+        working-directory: skills/product-language-fit
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python scripts/check_package.py --self-test
+      - run: python scripts/score_benchmark.py --self-test
