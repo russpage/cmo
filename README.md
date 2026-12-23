@@ -97,12 +97,13 @@ If upload is not available in your tenant, paste the `SKILL.md` text into the ch
 
 ### Also already published here
 
-These two skills were published earlier in this repository. They stay available.
+These skills were published earlier in this repository. They stay available.
 
 | Skill | What it is for |
 | --- | --- |
 | [VoicePrint](skills/voiceprint/README.md) | Prepare voice recordings for AI voice cloning, with a read-aloud script, natural speech prompts, and optional phonetic checks. |
 | [DataReady](skills/dataready/README.md) | Prepare messy data for databases, CRM imports, analysis, and ETL/ELT, with cleaning, validation, and a documented readiness decision. |
+| [SignalCheck](skills/signalcheck/README.md) | Check website tags and events, investigate failures, and retest fixes. |
 
 ## Starter templates
 

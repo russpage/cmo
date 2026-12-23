@@ -1,0 +1,4 @@
+interface:
+  display_name: "SignalCheck"
+  short_description: "Check your website’s tags and events"
+  default_prompt: "Use $signalcheck to check my website’s tags and events, show what to fix and what remains untested, check repairs against the original tests, and help set reviews at my chosen time."
